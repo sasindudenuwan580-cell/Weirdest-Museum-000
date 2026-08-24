@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weirdest Museums on Earth — Group 4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="noise"></div>
+
+<header class="nav">
+  <a class="brand" href="#home"><span class="brand-icon">♜</span><span>WEIRDEST<br><b>MUSEUMS</b></span></a>
+  <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="mainNav">
+    <a href="#home">HOME</a><a href="#museums">MUSEUMS</a><a href="#explore">EXPLORE</a>
+    <a href="#quiz">QUIZ</a><a href="#team">TEAM</a><a href="#conclusion">CONCLUSION</a>
+  </nav>
+  <a class="nav-btn" href="#museums">EXPLORE <span>↗</span></a>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="eyebrow">ESOFT METRO CAMPUS • GROUP 4</div>
+    <h1>WEIRDEST<br><em>MUSEUMS</em><br>ON EARTH</h1>
+    <p>Step beyond ordinary museums and discover unusual places where strange, mysterious and unexpected things become fascinating stories.</p>
+    <a class="gold-btn" href="#museums">EXPLORE THE UNKNOWN <span>→</span></a>
+  </div>
+  <div class="hero-door">
+    <div class="door-arch"><span>EVERY<br>STRANGE THING<br>HAS A STORY</span><small>SCROLL ↓</small></div>
+  </div>
+</section>
+
+<section id="museums" class="section museums-section">
+  <div class="section-title"><span>✦</span><h2>8 WEIRDEST MUSEUMS</h2><span>✦</span></div>
+  <p class="center-lead">Eight unusual destinations. Eight stories. One journey beyond the ordinary.</p>
+  <div id="museumGrid" class="museum-grid"></div>
+</section>
+
+<section class="stats">
+  <div><b>8</b><span>UNUSUAL<br>MUSEUMS</span></div>
+  <div><b>6</b><span>COUNTRIES<br>EXPLORED</span></div>
+  <div><b>170+</b><span>YEARS OF<br>HISTORY</span></div>
+  <div><b>∞</b><span>STORIES TO<br>DISCOVER</span></div>
+</section>
+
+<section id="explore" class="section explore-section">
+  <div class="explore-col">
+    <div class="section-title left"><span>✦</span><h2>CHOOSE YOUR MUSEUM</h2></div>
+    <p>Click a museum to learn more about it.</p>
+    <div id="miniMuseums" class="mini-museums"></div>
+  </div>
+  <div class="didyouknow">
+    <div class="eyebrow">DID YOU KNOW?</div>
+    <div class="bulb">♧</div>
+    <h3>Museums aren't always about art and history.</h3>
+    <p>Some of the most fascinating museums preserve the strange, the mysterious and even the unbelievable.</p>
+    
+  </div>
+  <div id="quiz" class="quiz">
+    <div class="eyebrow">QUICK QUIZ</div>
+    <h3>Test your knowledge!</h3>
+    <div id="quizBox"></div>
+    <button id="nextBtn" class="gold-btn" type="button">NEXT QUESTION →</button>
+  </div>
+</section>
+
+<section id="team" class="section team-section">
+  <div class="section-title"><span>✦</span><h2>MEET OUR TEAM — GROUP 4</h2><span>✦</span></div>
+  <div class="team-grid" id="teamGrid"></div>
+</section>
+
+<section id="conclusion" class="conclusion">
+  <div class="eyebrow">FINAL THOUGHT</div>
+  <h2>SEE THE WORLD<br><em>DIFFERENTLY.</em></h2>
+  <p>These museums challenge traditional ideas, turn unusual things into fascinating stories, and combine education, entertainment and culture.</p>
+  <a class="gold-btn" href="#home">BACK TO TOP ↑</a>
+</section>
+</main>
+
+<footer><span>⌖ ESOFT METRO CAMPUS</span><b>WEIRDEST MUSEUMS ON EARTH</b><span>GROUP 4 • 2026</span></footer>
+
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <button id="closeModal" class="close">×</button>
+    <div id="modalNumber" class="eyebrow"></div>
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
